@@ -1,0 +1,940 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.banner{
+  background-image: url("train.png.jpeg");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 800px;
+}
+.header{
+    background-color: white;
+    width: 100%;
+    height: 110px;
+    position: relative;
+}
+.logo1{
+    margin-left: 40px;
+    margin-top: 15px;
+}
+.logo2{
+    margin-top: 15px;
+    margin-left: 1300px;
+}
+#loginBtn {
+  width: 90px;
+  height: 40px;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 10px 20px;
+  background-color: #213d77;
+  color: white;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  left:190px;
+  bottom: 80px;
+}
+
+/* Modal Background */
+.modal {
+  display:none;
+  position: fixed;
+  z-index:1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.inbackground{
+    width: 350px;
+    height: 650px;
+    background-color:burlywood;
+}
+.inbackground .heading{
+    color: black;
+    position: relative;
+    left:100px;
+}
+.inbackground .username{
+    width: 300px;
+    height: 20px;
+    border-color:#0A3D62;
+    border-width: 2px;
+    border-radius: 2px;
+}
+.inbackground .password{
+    width: 300px;
+    height: 20px;
+    border-color:#0A3D62;
+    border-width: 2px;
+    border-radius: 2px;
+    position: relative;
+    bottom: 15px;
+}
+.forgot{
+    color: #0A3D62;
+    position: relative;
+    bottom: 30px;
+    right: 70px;
+    font-size: 12px;
+}
+.inbackground .modi{
+    width: 310px;
+    height: 240px;
+    position: relative;
+    bottom: 22px;
+}
+.inbackground .capcha{
+    background-color:#0A3D62 ;
+    color: white;
+    width:90% ;
+    height: 40px;
+    position: relative;
+    bottom: 40px;
+    left:20px;
+}
+.capcha h2{
+  position: relative;
+  right: 130px;
+  top: 8px;
+  color: white;
+}
+.inbackground .capchavalue{
+    border-color: #0A3D62;
+    width: 84%;
+    position: relative;
+    bottom: 40px;
+    left: 12px;
+}
+.inbackground .otp{
+    width: 20px;
+    height: 20px;
+    position: relative;
+    right: 302px;
+}
+.inbackground .booking{
+    color: #0A3D62;
+    font-size: 14px;
+    position: relative;
+    bottom: 64px;
+    right: 25px;
+}
+.inbackground .signin{
+    width:93%;
+    height: 40px;
+    background-color: darkorange;
+    color: white;
+    position: relative;
+    bottom: 60px;
+    left:10px;
+    border-radius: 3px;
+}
+.inbackground .signed{
+    padding: 10px;
+    font-size: 15px;
+
+}
+.travel{
+    width: 500px;
+    height: 95%;
+    position: relative;
+    bottom: 640px;
+    left:20%;
+}
+/* Modal Box */
+.modal-content {
+  background-color: white;
+  width: 900px;
+  height: 650px;
+  position: relative;
+  bottom: 200px;
+  margin: 15% auto;
+  padding: 20px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* Close Button */
+.close {
+  float: right;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Inputs */
+.modal-content input {
+  width: 90%;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+/* Login Button */
+.login-submit {
+  width: 70%;
+  position: relative;
+  top:30px;
+  padding: 10px;
+  background-color: #213d77;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.nav2{
+    text-decoration: none;
+    position: relative;
+    color: black;
+    cursor: pointer;
+    bottom: 80px;
+    left: 240px;
+    font-size: 15px;
+}
+.nav3{
+    text-decoration: none;
+    position: relative;
+    color: black;
+    cursor: pointer;
+    bottom: 80px;
+    left: 260px;
+    font-size: 15px;
+}
+.nav4{
+    text-decoration: none;
+    position: relative;
+    color: black;
+    cursor: pointer;
+    bottom: 80px;
+    left: 275px;
+    font-size: 15px;
+}
+.nav5{
+    text-decoration: none;
+    position: relative;
+    color: black;
+    cursor: pointer;
+    bottom: 80px;
+    left: 290px;
+    font-size: 15px;
+}
+.nav6{
+    text-decoration: none;
+    position: relative;
+    color:red;
+    cursor: pointer;
+    bottom: 80px;
+    left: 310px;
+    font-size: 15px;
+    font-weight: 600;
+}
+.nav7{
+    background-color: gray;
+    color: white;
+    width: 100px;
+    height: 40px;
+    text-decoration: none;
+    position: relative;
+    bottom: 80px;
+    left: 330px;
+    padding: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 15px;
+}
+.nav8{
+    position: relative;
+    left: 1040px;
+    bottom: 130px;
+    font-size: 15px;
+    font-weight: 600px;
+}
+.nav9{
+   position: relative;
+   bottom: 175px;
+   left: 1225px;
+   font-size: 15px;
+   cursor: pointer;
+}
+.nav10{
+    position: relative;
+    bottom: 217px;
+    left: 1260px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.nav11{
+    position: relative;
+    bottom: 263px;
+    left: 1290px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.nav12{
+    position: relative;
+    bottom: 305px;
+    left: 1330px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.nav13{
+    width: 25px;
+    height: 20px;
+    position: relative;
+    bottom: 315px;
+    left: 220px;
+}
+.dropdown{
+    position: relative;
+    display: inline-block;
+    left:300px;
+    bottom: 60px;
+}
+.dropdown button{
+    background-color: darkblue;
+    color: white;
+    padding: 10px 15px;
+    border:none;
+    cursor:pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+.dropdown a{
+    display:block;
+    color: black;
+    text-decoration: none;
+    padding: 10px 15px;
+    
+}
+.dropdown .content{
+    position: absolute;
+    display: none;
+    background-color:white;
+    min-width: 165px;
+}
+.dropdown:hover .content{
+    display: block;
+}
+.dropdown:hover button{
+    background-color: darkblue
+
+}
+.dropdown a:hover{
+    background-color:pink;
+}
+.dropdown1{
+    position: relative;
+    display: inline-block;
+    left:320px;
+    bottom: 60px;
+}
+.dropdown1 h4{
+    color:darkorange;
+    border:none;
+    cursor:pointer;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-decoration-color: darkorange;
+}
+.dropdown1 .choice1{
+    display:block;
+    padding: 10px 15px;
+    text-decoration: none;
+    font-size: 19px;
+    color: black;
+}
+.dropdown1 .content1{
+    position: absolute;
+    display: none;
+    background-color:white;
+    min-width: 165px;
+}
+.dropdown1:hover .content1{
+    display: block;
+}
+.dropdown1:hover h4{
+    background-color: white;
+
+}
+.dropdown1 .choice1:hover{
+    background-color:pink;
+}
+.dropdown2 {
+  position: relative;
+  display: inline-block;
+  left:330px;
+  bottom: 60px;
+}
+#text {
+  background-color: darkblue;
+  color: white;
+  padding: 10px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.5s;
+  font-family: sans-serif;
+  width: 150px;
+  text-align: center;
+  white-space: nowrap;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 220px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.dropdown-content .choice2 {
+  display: block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: black;
+}
+
+.dropdown-content .choice2:hover {
+  background-color: pink;
+}
+.dropdown2:hover .dropdown-content {
+  display: block;
+}
+.flip {
+  transform: rotateX(90deg);
+}
+.dropdown3{
+  position: relative;
+  display: inline-block;
+  left:350px;
+  bottom: 60px;
+}
+.dropdown3 .nav14{
+ color: black;
+ border: none;
+ cursor: pointer;
+ font-size: 15px;
+ text-decoration-thickness: 3px;
+ text-decoration: underline bold;
+ text-decoration-color: darkorange;
+}
+.dropdown3 .choice3{
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 19px;
+  color: black;
+}
+.dropdown3 .content3{
+  position: absolute;
+  display: none;
+  background-color: white;
+  width: 230px;
+}
+.dropdown3:hover .content3{
+  display: block;
+}
+.dropdown3:hover .nav14{
+  background-color:none;
+}
+.dropdown3:hover .choice3:hover{
+  background-color:pink
+}
+.nav15{
+text-decoration: none;
+    position: relative;
+    color: black;
+    cursor: pointer;
+    bottom: 60px;
+    left: 360px;
+    font-size: 15px;
+}
+.nav16{
+text-decoration: none;
+    position: relative;
+    color: black;
+    cursor: pointer;
+    bottom: 60px;
+    left: 375px;
+    font-size: 15px;
+}
+.nav17{
+text-decoration: none;
+    position: relative;
+    color: black;
+    cursor: pointer;
+    bottom: 60px;
+    left: 390px;
+    font-size: 15px;
+}
+.dropdown4{
+  position: relative;
+  display: inline-block;
+  left:400px;
+  bottom: 60px;
+}
+.dropdown4 .nav18{
+ color: black;
+ border: none;
+ cursor: pointer;
+ font-size: 15px;
+ text-decoration: none;
+}
+.dropdown4 .choice4{
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 19px;
+  color: black;
+}
+.dropdown4 .content4{
+  position: absolute;
+  display: none;
+  background-color: white;
+  width: 230px;
+}
+.dropdown4:hover .content4{
+  display: block;
+}
+.dropdown4:hover .nav18{
+  background-color:none;
+}
+.dropdown4:hover .choice4:hover{
+  background-color:pink
+}
+.dropdown5{
+  position: relative;
+  display: inline-block;
+  left:410px;
+  bottom: 60px;
+}
+.dropdown5 .nav19{
+ color: black;
+ border: none;
+ cursor: pointer;
+ font-size: 15px;
+ text-decoration: none;
+}
+.dropdown5 .choice5{
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 19px;
+  color: black;
+}
+.dropdown5 .content5{
+  position: absolute;
+  display: none;
+  background-color: white;
+  width: 230px;
+}
+.dropdown5:hover .content5{
+  display: block;
+}
+.dropdown5:hover .nav19{
+  background-color:none;
+}
+.dropdown5:hover .choice5:hover{
+  background-color:pink
+}
+.dropdown6{
+  position: relative;
+  display: inline-block;
+  left:420px;
+  bottom: 60px;
+}
+.dropdown6 .nav20{
+ color: black;
+ border: none;
+ cursor: pointer;
+ font-size: 15px;
+ text-decoration: none;
+}
+.dropdown6 .choice6{
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 19px;
+  color: black;
+}
+.dropdown6 .content6{
+  position: absolute;
+  display: none;
+  background-color: white;
+  width: 230px;
+}
+.dropdown6:hover .content6{
+  display: block;
+}
+.dropdown6:hover .nav20{
+  background-color:none;
+}
+.dropdown6:hover .choice6:hover{
+  background-color:pink
+}
+h1{
+    color: #0A3D62;
+    font-size: 50px;
+    padding-left: 70%;
+    position: relative;
+    bottom: 90px;
+}
+h2{
+    font-weight: 30;
+    font-family: sans-serif;
+    color:#0A3D62;
+    padding-left: 75%;
+    position: relative;
+    bottom: 120px;
+}
+.body{
+  background-color: white;
+  width: 700px;
+  margin-left: 80px;
+  position: relative;
+  bottom: 210px;
+  height: 450px;
+}
+.body1{
+  background-color: darkblue;
+  color: white;
+  width: 350px;
+  height: 35px;
+}
+.head1{
+  font-weight: 600;
+  padding-top: 10px;
+  text-align: center;
+}
+.body2{
+  background-color: darkblue;
+  color: white;
+  width: 340px;
+  height: 35px;
+  position: relative;
+  left: 360px;
+  bottom: 57px;
+}
+.head2{
+  font-weight: 600;
+  padding-top: 10px;
+  text-align: center;
+}
+.bookticket{
+  color: #0A3D62;
+  font-weight: 600;
+  position: relative;
+  right: 250px;
+  bottom: 50px;
+  font-size: 25px;
+}
+.field {
+  position: relative;
+  width: 350px;
+  bottom: 550px;
+  left:100px;
+}
+
+.field input {
+  width: 350px;
+  padding: 14px 10px;
+  font-size: 16px;
+  border: 1px solid #0A3D62;
+  border-width: 2px;
+  border-radius: 4px;
+  outline: none;
+  background: transparent;
+  
+}
+
+.field label {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  color: #0a3d91;           /* blue From text */
+  font-size: 16px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  transition: 0.25s ease;
+  background: #fff;
+  padding: 0 4px;
+}
+
+/* 👇 when clicked or value entered */
+.field input:focus + label,
+.field input:valid + label {
+  top: -8px;
+  font-size: 12px;
+  color: #0a3d91;
+}
+.date-field {
+  position: relative;
+  width: 250px;
+  left:500px;
+  bottom: 600px;
+}
+
+.date-field input {
+  width: 250px;
+  height: 18px;
+  padding: 14px 10px;
+  font-size: 16px;
+  border: 1px solid #0A3D62;  /* thin border */
+  border-radius: 4px;
+  border-width: 2px;
+  outline: none;
+  background: transparent;
+}
+
+/* label inside box */
+.date-field label {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  color:#0A3D62;            /* IRCTC-like blue */
+  font-size: 14px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  transition: 0.25s ease;
+  background: #fff;
+  padding: 0 4px;
+}
+
+/* when clicked or date selected */
+.date-field input:focus + label,
+.date-field input:valid + label {
+  top: -8px;
+  font-size: 12px;
+  color: #6b8fd6;
+}
+.field1 {
+  position: relative;
+  width: 350px;
+  bottom: 590px;
+  left:100px;
+}
+
+.field1 input {
+  width: 350px;
+  padding: 14px 10px;
+  font-size: 16px;
+  border: 1px solid #0A3D62;
+  border-width: 2px;
+  border-radius: 4px;
+  outline: none;
+  background: transparent;
+  
+}
+
+.field1 label {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  color: #0a3d91;           /* blue From text */
+  font-size: 16px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  transition: 0.25s ease;
+  background: #fff;
+  padding: 0 4px;
+}
+
+/* 👇 when clicked or value entered */
+.field1 input:focus + label,
+.field1 input:valid + label {
+  top: -8px;
+  font-size: 12px;
+  color: #0a3d91;
+}
+.select-box {
+  width: 280px;
+  position: relative;
+  left:500px;
+  bottom: 640px;
+}
+
+.select-box select {
+  width: 275px;
+  padding: 14px 41px 14px 40px;
+  font-size: 16px;
+  border: 2px solid #0A3D62; /* BLUE border */
+  border-radius: 4px;
+  appearance: none;
+  background: #fff;
+  cursor: pointer;
+  color: #0A3D62;            /* BLUE text */
+}
+
+/* suitcase icon */
+.select-box::before {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* dropdown arrow */
+.select-box::after {
+  content: "▼";
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px;
+  color: #0A3D62;           /* BLUE arrow */
+  pointer-events: none;
+}
+
+/* focus stays blue */
+.select-box select:focus {
+  outline: none;
+  border-color: #0A3D62;
+}
+.general-box {
+  width: 370px;
+  position: relative;
+  left:100px;
+  bottom:630px;
+}
+
+.general-box select {
+  width: 370px;
+  padding: 14px 41px 14px 40px;
+  font-size: 16px;
+  border: 2px solid #0A3D62; /* BLUE border */
+  border-radius: 4px;
+  appearance: none;
+  background: #fff;
+  cursor: pointer;
+  color: #0A3D62;            /* BLUE text */
+}
+
+/* suitcase icon */
+.general-box::before {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* dropdown arrow */
+.general-box::after {
+  content: "▼";
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px;
+  color: #0A3D62;           /* BLUE arrow */
+  pointer-events: none;
+}
+
+/* focus stays blue */
+.general-box select:focus {
+  outline: none;
+  border-color: #0A3D62;
+}
+.checkbox1{
+  font-size: 14px;
+  position: relative;
+  bottom: 640px;
+  left:100px;
+  color: #0A3D62;
+  cursor: pointer;
+}
+.checkbox2{
+  font-size: 14px;
+  position: relative;
+  bottom: 690px;
+  left:400px;
+  color: #0A3D62;
+  cursor: pointer;
+}
+.checkbox3{
+  font-size: 14px;
+  position: relative;
+  bottom: 700px;
+  left:100px;
+  color: #0A3D62;
+  cursor: pointer;
+}
+.checkbox4{
+  font-size: 14px;
+  position: relative;
+  bottom: 750px;
+  left:400px;
+  color: #0A3D62;
+  cursor: pointer;
+}
+.box1{
+  background-color: darkorange;
+  color: white;
+  width: 90px;
+  height: 35px;
+  padding-left: 20px;
+  padding-right: 20px;
+  position: relative;
+  bottom: 740px;
+  left:110px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.box2{
+  background-color: darkorange;
+  color: white;
+  width: 250px;
+  height: 35px;
+  position: relative;
+  bottom: 795px;
+  left:420px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.contact{
+  background-color: white;
+  width: 700px;
+  position: relative;
+  bottom: 785px;
+  height: 120px;
+  left: 80px;
+}
+.contact1{
+  color: dodgerblue;
+  text-align: center;
+  padding-top: 15px;
+  cursor: pointer;
+}
+.contact2{
+  color: dodgerblue;
+  text-align: center;
+  position: relative;
+  bottom: 10px;
+  cursor: pointer;
+}
+.contact3{
+  font-size: 12px;
+  text-align: center;
+  color: red;
+  position: relative;
+  bottom: 25px;
+}
+.help{
+  width: 120px;
+  height: 70px;
+  position: relative;
+  bottom: 170px;
+  left:1400px;
+}
+.deal{
+  width: 100px;
+  height: 50px;
+  position: relative;
+  bottom: 170px;
+  left: 830px;
+}
